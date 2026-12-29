@@ -8,6 +8,6 @@ export interface Scene {
 
 export const scenes: Record<SceneRoute, Scene> = {
   "/": { image: "/media/lighthouse.webp", focalPoint: "71% center" },
-  "/about": { image: "/media/about-ice.webp", focalPoint: "right center" },
-  "/projects": { image: "/media/iceberg.webp", focalPoint: "89% center" },
+  "/about": { image: "/media/rainier.webp", focalPoint: "85% center" },
+  "/projects": { image: "/media/distant-iceberg.webp", focalPoint: "78% center" },
 };

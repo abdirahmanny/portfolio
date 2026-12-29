@@ -19,7 +19,7 @@ export default function HomePage() {
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <ActionLink href="/about" variant="secondary">More about me</ActionLink>
-            <ActionLink href="/projects" variant="secondary">Explore SkyOps and Atlas</ActionLink>
+            <ActionLink href="/projects" variant="secondary">Explore my projects</ActionLink>
           </div>
         </Container>
       </section>

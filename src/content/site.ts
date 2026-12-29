@@ -10,7 +10,7 @@ export const site = {
     graduation: "Expected Winter 2028",
   },
   socialLinks: {
-    github: "https://github.com/AbdirahmanA24",
+    github: "https://github.com/Abdirahmanny",
     linkedin: "https://www.linkedin.com/in/abdirahmanmahmed/",
     email: "mailto:ama.ahmed2@outlook.com",
   },

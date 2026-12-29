@@ -16,8 +16,6 @@
   --color-sea: #233C4C;
   --color-fog: #738C99;
   --color-lantern: #D6E4EA;
-  --color-skyops: #A3BBC8;
-  --color-atlas: #A8BEE1;
   --font-serif: "Instrument Serif", Georgia, serif;
   --font-sans: "Instrument Sans Variable", system-ui, sans-serif;
   --breakpoint-tablet: 48rem;
@@ -84,6 +82,7 @@
     background: var(--color-bg);
     color: var(--color-text);
     font: var(--type-body)/var(--leading-body) var(--font-sans);
+    overflow-wrap: anywhere;
   }
   :focus-visible {
     outline: var(--focus-width) solid var(--color-focus);

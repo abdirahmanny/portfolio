@@ -5,8 +5,8 @@ import { site } from "@/content/site";
 
 export function About() {
   return (
-    <Container className="pb-24 pt-[min(50svh,75vw)] tablet:pt-24">
-      <div className="max-w-[42ch] space-y-12 [text-shadow:0_1px_4px_#020608] tablet:max-w-[min(48ch,42vw)]">
+    <Container className="pb-24 pt-[calc(52svh-4rem)] desktop:pt-24">
+      <div className="max-w-[48ch] space-y-12 [text-shadow:0_1px_4px_#020608] desktop:max-w-[min(48ch,42vw)]">
         <div>
           <h1 className="type-project-title">About me</h1>
           <p className="mt-5">{site.biography}</p>

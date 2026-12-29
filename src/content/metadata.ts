@@ -15,7 +15,7 @@ export const siteUrl = (() => {
 const descriptions: Record<SceneRoute, string> = {
   "/": "Abdirahman Ahmed builds software at the intersection of applied AI, full-stack development, and data engineering.",
   "/about": "Meet Abdirahman Ahmed, a University of Minnesota computer science student interested in applied AI and data-driven software.",
-  "/projects": "Explore SkyOps, an aviation disruption simulator, and Atlas, an interactive analysis of NASA exoplanet data.",
+  "/projects": "Explore Meridian’s flight delay simulator, Atlas’s NASA exoplanet catalog, and Cipher’s document search and citation tools.",
 };
 
 export function pageMetadata(route: SceneRoute, title?: string): Metadata {

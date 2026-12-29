@@ -5,9 +5,9 @@ import { projects } from "@/content/projects";
 
 export function ProjectList() {
   return (
-    <Container className="pb-24 pt-20 tablet:pt-24">
+    <Container className="pb-24 pt-[calc(52svh-4rem)] desktop:pt-24">
       <h1 className="type-project-title">Projects</h1>
-      <div className="mt-10 max-w-[62ch] space-y-14">
+      <div className="mt-10 max-w-[62ch] space-y-14 desktop:max-w-[min(62ch,46vw)]">
         {Object.entries(projects).map(([slug, project]) => (
           <article key={slug} aria-labelledby={`${slug}-title`} className="scroll-reveal border-t border-rule pt-6">
             <h2 id={`${slug}-title`} className="type-preview-title">{project.name}</h2>
@@ -20,7 +20,12 @@ export function ProjectList() {
               {project.technologies.map((technology) => <li key={technology}>{technology}</li>)}
             </ul>
             <div className="mt-5 flex flex-wrap gap-3">
-              <ActionLink href={project.links.live} variant="primary" aria-label={`Open ${project.name} live application (new tab)`}>Live application</ActionLink>
+              {project.links.live && (
+                <ActionLink href={project.links.live} variant="primary" aria-label={`Open ${project.name} live application (new tab)`}>Live application</ActionLink>
+              )}
+              {project.links.evaluation && (
+                <ActionLink href={project.links.evaluation} variant="primary" aria-label={`Open ${project.name} evaluation report (new tab)`}>Evaluation report</ActionLink>
+              )}
               <ActionLink href={project.links.repository} variant="secondary" aria-label={`Open ${project.name} GitHub repository (new tab)`}>GitHub</ActionLink>
             </div>
             {project.media?.map(({ src, alt, caption, width, height }) => (
